@@ -1,0 +1,27 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "GoodsReceipts",
+    "kind": "bucket",
+    "type": "orchestratorBucket",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "GoodsReceipts",
+      "description": "Bucket for goods receipts",
+      "type": "Orchestrator",
+      "options": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "7bae8620-7378-490c-9a14-aebea1021ca8"
+  }
+}

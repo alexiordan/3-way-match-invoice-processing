@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Get PO",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "4545b765-0bd7-4fb9-b0bb-6459d8397b49",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Get PO",
+      "description": null
+    },
+    "locks": [],
+    "key": "1f43fdc5-e21b-404f-a0b6-62ad2f6aaa82"
+  }
+}

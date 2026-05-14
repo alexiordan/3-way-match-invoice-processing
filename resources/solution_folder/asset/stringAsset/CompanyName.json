@@ -1,0 +1,29 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "CompanyName",
+    "kind": "asset",
+    "type": "stringAsset",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "CompanyName",
+      "description": null,
+      "type": "Text",
+      "scope": "Global",
+      "value": "OneCompany",
+      "accountMachineValues": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "3e7f0885-8cdf-47ad-88dd-a8bb59c6e086"
+  }
+}

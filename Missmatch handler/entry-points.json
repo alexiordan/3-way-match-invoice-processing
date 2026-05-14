@@ -1,0 +1,13 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "content/Workflow.json",
+      "uniqueId": "f1cccba2-971c-4567-ae36-b1082284f805",
+      "type": "Api",
+      "input": null,
+      "output": null
+    }
+  ]
+}

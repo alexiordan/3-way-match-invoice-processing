@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="50727843">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:variables version="v1">
+        <uipath:inputOutput id="error" name="Error" type="jsonSchema" elementId="Activity_9IpNpm"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error2" name="Error" type="jsonSchema" elementId="Activity_Ybc2k6"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error3" name="Error" type="jsonSchema" elementId="Activity_lO7cTl"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="content" name="content" type="string" elementId="Activity_lO7cTl" />
+        <uipath:inputOutput id="missmatchesFound" name="missmatchesFound" type="boolean" elementId="Activity_lO7cTl" />
+        <uipath:inputOutput id="error4" name="Error" type="jsonSchema" elementId="Activity_g0Z5lb"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error5" name="Error" type="jsonSchema" elementId="Activity_sZ1ZFH"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="error6" name="Error" type="jsonSchema" elementId="Activity_JLeTto"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+      </uipath:variables>
+      <uipath:bindings version="v1">
+        <uipath:binding id="buGteM3lr" name="folderPath" type="string" resource="process" resourceSubType="Api" resourceKey="Get PO" propertyAttribute="folderPath" />
+        <uipath:binding id="bA5G136Zg" name="name" type="string" default="Get PO" resource="process" resourceSubType="Api" resourceKey="Get PO" propertyAttribute="name" />
+        <uipath:binding id="bqDQ7PeXC" name="folderPath" type="string" resource="process" resourceKey="Get goods receipt" propertyAttribute="folderPath" />
+        <uipath:binding id="bf7zsxnXf" name="name" type="string" default="Get goods receipt" resource="process" resourceKey="Get goods receipt" propertyAttribute="name" />
+        <uipath:binding id="bv3LxcTK9" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Matching Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bC4ZVIfuy" name="name" type="string" default="Matching Agent" resource="process" resourceSubType="Agent" resourceKey="Matching Agent" propertyAttribute="name" />
+        <uipath:binding id="bo3xKq3xh" name="folderPath" type="string" resource="process" resourceSubType="Api" resourceKey="Missmatch handler" propertyAttribute="folderPath" />
+        <uipath:binding id="bNAKbXsFd" name="name" type="string" default="Missmatch handler" resource="process" resourceSubType="Api" resourceKey="Missmatch handler" propertyAttribute="name" />
+        <uipath:binding id="brMSmkjam" name="folderPath" type="string" resource="process" resourceSubType="Api" resourceKey="Payment processor" propertyAttribute="folderPath" />
+        <uipath:binding id="bpydisu4I" name="name" type="string" default="Payment processor" resource="process" resourceSubType="Api" resourceKey="Payment processor" propertyAttribute="name" />
+        <uipath:binding id="bOpK8lCCx" name="folderPath" type="string" resource="process" resourceSubType="Api" resourceKey="Notifier" propertyAttribute="folderPath" />
+        <uipath:binding id="bLjY4CptU" name="name" type="string" default="Notifier" resource="process" resourceSubType="Api" resourceKey="Notifier" propertyAttribute="name" />
+      </uipath:bindings>
+      <uipath:migrationVersion version="14" />
+      <uipath:intsvcActivityConfig version="v2" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="0825c2a9-5ff0-4c3a-9600-88289b9beed0" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Activity_9IpNpm</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Activity_9IpNpm" name="Get PO">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.ExecuteApiWorkflowAsync" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bA5G136Zg" />
+            <uipath:input name="folderPath" type="string" value="=bindings.buGteM3lr" />
+            <uipath:input name="_label" type="string" value="Get PO" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Event_start-Activity_9IpNpm</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_9IpNpm-Activity_Ybc2k6</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_Ybc2k6" name="Get goods receipt">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bf7zsxnXf" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bqDQ7PeXC" />
+            <uipath:input name="_label" type="string" value="Get goods receipt" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error2" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_9IpNpm-Activity_Ybc2k6</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_Ybc2k6-Activity_lO7cTl</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_JLeTto" name="Notify users">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.ExecuteApiWorkflowAsync" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bLjY4CptU" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bOpK8lCCx" />
+            <uipath:input name="_label" type="string" value="Notifier" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error6" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_9cSeiE</bpmn:incoming>
+      <bpmn:incoming>edge_FKHouR</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_JLeTto-Event_zyxOWB</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="Event_zyxOWB">
+      <bpmn:incoming>edge_Activity_JLeTto-Event_zyxOWB</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="Gateway_UYxT1V" default="edge_ANYjVW">
+      <bpmn:incoming>edge_FO0GAt</bpmn:incoming>
+      <bpmn:outgoing>edge_ANYjVW</bpmn:outgoing>
+      <bpmn:outgoing>edge_Gateway_UYxT1V-Activity_sZ1ZFH</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Activity_g0Z5lb" name="Record mismatch">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.ExecuteApiWorkflowAsync" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bNAKbXsFd" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bo3xKq3xh" />
+            <uipath:input name="_label" type="string" value="Missmatch handler" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error4" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_ANYjVW</bpmn:incoming>
+      <bpmn:outgoing>edge_9cSeiE</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_lO7cTl" name="Analyze">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bC4ZVIfuy" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bv3LxcTK9" />
+            <uipath:input name="_label" type="string" value="Agent" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error3" />
+          <uipath:output name="content" type="string" source="=content" var="content" />
+          <uipath:output name="missmatchesFound" type="boolean" source="=missmatchesFound" var="missmatchesFound" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_Ybc2k6-Activity_lO7cTl</bpmn:incoming>
+      <bpmn:outgoing>edge_FO0GAt</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_sZ1ZFH" name="Perform payment">
+      <bpmn:extensionElements>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.ExecuteApiWorkflowAsync" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bpydisu4I" />
+            <uipath:input name="folderPath" type="string" value="=bindings.brMSmkjam" />
+            <uipath:input name="_label" type="string" value="Payment processor" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error5" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Gateway_UYxT1V-Activity_sZ1ZFH</bpmn:incoming>
+      <bpmn:outgoing>edge_FKHouR</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sequenceFlow id="edge_Event_start-Activity_9IpNpm" sourceRef="Event_start" targetRef="Activity_9IpNpm" />
+    <bpmn:sequenceFlow id="edge_Activity_9IpNpm-Activity_Ybc2k6" sourceRef="Activity_9IpNpm" targetRef="Activity_Ybc2k6" />
+    <bpmn:sequenceFlow id="edge_Activity_JLeTto-Event_zyxOWB" sourceRef="Activity_JLeTto" targetRef="Event_zyxOWB" />
+    <bpmn:sequenceFlow id="edge_9cSeiE" sourceRef="Activity_g0Z5lb" targetRef="Activity_JLeTto" />
+    <bpmn:sequenceFlow id="edge_ANYjVW" name="missmatchFound" sourceRef="Gateway_UYxT1V" targetRef="Activity_g0Z5lb">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=js:vars.missmatchesFound</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_Activity_Ybc2k6-Activity_lO7cTl" sourceRef="Activity_Ybc2k6" targetRef="Activity_lO7cTl" />
+    <bpmn:sequenceFlow id="edge_FO0GAt" sourceRef="Activity_lO7cTl" targetRef="Gateway_UYxT1V" />
+    <bpmn:sequenceFlow id="edge_Gateway_UYxT1V-Activity_sZ1ZFH" sourceRef="Gateway_UYxT1V" targetRef="Activity_sZ1ZFH">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=js:vars.missmatchesFound == false</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_FKHouR" sourceRef="Activity_sZ1ZFH" targetRef="Activity_JLeTto" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="86" y="200" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="86" y="241" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_9IpNpm" bpmnElement="Activity_9IpNpm">
+        <dc:Bounds x="170" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="170" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_Ybc2k6" bpmnElement="Activity_Ybc2k6">
+        <dc:Bounds x="318" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="318" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_JLeTto" bpmnElement="Activity_JLeTto">
+        <dc:Bounds x="897" y="177" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="897" y="262" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_zyxOWB" bpmnElement="Event_zyxOWB">
+        <dc:Bounds x="1045" y="199" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1045" y="240" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Gateway_UYxT1V" bpmnElement="Gateway_UYxT1V">
+        <dc:Bounds x="643" y="193" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="643" y="248" width="50" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_g0Z5lb" bpmnElement="Activity_g0Z5lb">
+        <dc:Bounds x="745" y="333" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="745" y="418" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_lO7cTl" bpmnElement="Activity_lO7cTl">
+        <dc:Bounds x="483" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="483" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_sZ1ZFH" bpmnElement="Activity_sZ1ZFH">
+        <dc:Bounds x="745" y="177" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="745" y="262" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Activity_9IpNpm" bpmnElement="edge_Event_start-Activity_9IpNpm">
+        <di:waypoint x="122" y="218" />
+        <di:waypoint x="170" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_9IpNpm-Activity_Ybc2k6" bpmnElement="edge_Activity_9IpNpm-Activity_Ybc2k6">
+        <di:waypoint x="270" y="218" />
+        <di:waypoint x="318" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_JLeTto-Event_zyxOWB" bpmnElement="edge_Activity_JLeTto-Event_zyxOWB">
+        <di:waypoint x="997" y="217" />
+        <di:waypoint x="1045" y="217" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_9cSeiE" bpmnElement="edge_9cSeiE">
+        <di:waypoint x="845" y="373" />
+        <di:waypoint x="947" y="373" />
+        <di:waypoint x="947" y="257" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_ANYjVW" bpmnElement="edge_ANYjVW">
+        <di:waypoint x="668" y="243" />
+        <di:waypoint x="668" y="373" />
+        <di:waypoint x="745" y="373" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_Ybc2k6-Activity_lO7cTl" bpmnElement="edge_Activity_Ybc2k6-Activity_lO7cTl">
+        <di:waypoint x="418" y="218" />
+        <di:waypoint x="483" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_FO0GAt" bpmnElement="edge_FO0GAt">
+        <di:waypoint x="583" y="218" />
+        <di:waypoint x="643" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Gateway_UYxT1V-Activity_sZ1ZFH" bpmnElement="edge_Gateway_UYxT1V-Activity_sZ1ZFH">
+        <di:waypoint x="693" y="218" />
+        <di:waypoint x="745" y="217" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_FKHouR" bpmnElement="edge_FKHouR">
+        <di:waypoint x="845" y="217" />
+        <di:waypoint x="897" y="217" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

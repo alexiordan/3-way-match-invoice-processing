@@ -1,0 +1,40 @@
+{
+  "SolutionId": "be471c48-9eda-4fcb-9015-7b5247cc2eb3",
+  "Projects": [
+    {
+      "Id": "3cce328c-59f5-47ef-80ab-ba27eb28bd6b",
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Three-Way Match Process/project.uiproj"
+    },
+    {
+      "Id": "4545b765-0bd7-4fb9-b0bb-6459d8397b49",
+      "Type": "Api",
+      "ProjectRelativePath": "Get PO/project.uiproj"
+    },
+    {
+      "Id": "20116bb6-5fc3-4cf3-b7d7-e7d187b13654",
+      "Type": "Process",
+      "ProjectRelativePath": "Get goods receipt/project.uiproj"
+    },
+    {
+      "Id": "c207d4d4-5fb1-4a52-93c4-0b8d921a27a8",
+      "Type": "Agent",
+      "ProjectRelativePath": "Matching Agent/project.uiproj"
+    },
+    {
+      "Id": "ffddadc9-3b88-4e34-bec1-619e6277bfc2",
+      "Type": "Api",
+      "ProjectRelativePath": "Missmatch handler/project.uiproj"
+    },
+    {
+      "Id": "ba4f70f7-93eb-4e76-8304-91377f3f4a18",
+      "Type": "Api",
+      "ProjectRelativePath": "Payment processor/project.uiproj"
+    },
+    {
+      "Id": "6145f3c6-7f8c-40f2-931e-7a589990743a",
+      "Type": "Api",
+      "ProjectRelativePath": "Notifier/project.uiproj"
+    }
+  ]
+}

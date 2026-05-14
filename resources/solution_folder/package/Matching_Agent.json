@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Matching Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "c207d4d4-5fb1-4a52-93c4-0b8d921a27a8",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Matching Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "2087bbd7-3dcf-44b7-ba9c-58e8879874aa"
+  }
+}

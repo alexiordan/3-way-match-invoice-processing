@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Get goods receipt",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "20116bb6-5fc3-4cf3-b7d7-e7d187b13654",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Get goods receipt",
+      "description": null
+    },
+    "locks": [],
+    "key": "001e7818-ddbd-4599-96b6-f2c65758bfcc"
+  }
+}

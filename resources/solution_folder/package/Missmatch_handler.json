@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Missmatch handler",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "ffddadc9-3b88-4e34-bec1-619e6277bfc2",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Missmatch handler",
+      "description": null
+    },
+    "locks": [],
+    "key": "f9c4f31c-0b3f-4d49-87b6-2419c885c59b"
+  }
+}

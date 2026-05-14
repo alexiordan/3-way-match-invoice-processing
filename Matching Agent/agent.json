@@ -1,0 +1,58 @@
+{
+  "version": "1.1.0",
+  "settings": {
+    "model": "gpt-5.4",
+    "maxTokens": 128000,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "content": {
+        "type": "string",
+        "description": "Output content"
+      },
+      "missmatchesFound": {
+        "type": "boolean"
+      }
+    },
+    "title": "Outputs"
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "targetRuntime": "pythonAgent",
+    "showProjectCreationExperience": false
+  },
+  "type": "lowCode",
+  "projectId": "fe4190f4-0ee8-4a73-8d71-7e5b14844046",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an agentic assistant.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are an agentic assistant."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Match the PO with the goods receipt and output whether there are mismatches or not. If there are, what are those? ",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "Match the PO with the goods receipt and output whether there are mismatches or not. If there are, what are those? "
+        }
+      ]
+    }
+  ]
+}

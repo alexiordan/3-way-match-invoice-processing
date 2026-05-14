@@ -1,0 +1,5 @@
+{
+  "Name": "Notifier",
+  "MainFile": "Workflow.json",
+  "ProjectType": "Api"
+}
